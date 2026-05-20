@@ -113,7 +113,6 @@ After modelling data as a result we have a spreadsheet with cleaned dataset and 
 ![](https://miro.medium.com/v2/resize:fit:828/format:webp/1*Mnj6vDI98h8pqnnoB0U2-Q.png)
 
 ### Task 4: Present to the Client
-Present your powerpoint presentation to the client and deliver the insights of your analysis [click here to see the presentation.](https://drive.google.com/file/d/1VMY-uX9w76sINur_7f5A6S-HTRnnyj3E/view?usp=drive_link)
-
+Present your powerpoint presentation to the client and deliver the insights of your analysis 
 #### Insight:
 In the top 5 categories food is the common theme with 'Healthy Eating' ranking the highest. This is the indication to the audience within the user base. We suggest you could use this insight to create a campaign and work with healthy eating brands to boost user engagement.
